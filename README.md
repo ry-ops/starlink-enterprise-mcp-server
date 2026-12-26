@@ -12,6 +12,8 @@
 
 <p align="center"><b>Your whole Starlink terminal fleet, one conversation away.</b> An MCP server for the Starlink Enterprise API: ask Claude about terminals, signal and obstructions, service lines and data usage, addresses and coverage, in plain English.</p>
 
+<p align="center"><a href="https://ry-ops.github.io/starlink-enterprise-mcp-server/"><b>See the website</b></a></p>
+
 ---
 
 ## ✨ Ask things like

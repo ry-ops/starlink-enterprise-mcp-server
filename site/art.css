@@ -1,0 +1,41 @@
+.art text{font-family:var(--sans);fill:var(--ink);font-size:14px}
+.art .mono{font-family:var(--mono)}
+.art .dim{fill:var(--stone)}
+.art .acc{fill:var(--accent)}
+.art .okf{fill:var(--ok)}
+.art .inv{fill:var(--bg)}
+.art .b{font-weight:650}
+.art .card{fill:var(--panel);stroke:var(--ink);stroke-width:1}
+.art .soft{fill:var(--bg);stroke:var(--rule);stroke-width:1}
+.art .slab{fill:var(--clay)}
+.art .slab2{fill:var(--clay2)}
+.art .inkf{fill:var(--ink)}
+.art .good{fill:var(--ok-wash);stroke:var(--ok);stroke-width:1.2}
+.art .bad{fill:var(--accent-wash);stroke:var(--accent);stroke-width:1.2}
+.art .hair{fill:none;stroke:var(--rule);stroke-width:1}
+.art .line{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.art .aline{fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.art .okline{fill:none;stroke:var(--ok);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.art .wire{fill:none;stroke:var(--stone);stroke-width:1.3;stroke-dasharray:3 5}
+.art .awire{fill:none;stroke:var(--accent);stroke-width:1.6;stroke-dasharray:3 5}
+/* motion: a 14 s loop. .s1 to .s8 arrive in turn, hold, and leave together; still, all are shown. */
+@media (prefers-reduced-motion:no-preference){
+  .art .wire,.art .awire{animation:dash 1.2s linear infinite}
+  .art .led{animation:led 2.4s ease-in-out infinite}
+  .art .s1{animation:s1 14s linear infinite both}.art .s2{animation:s2 14s linear infinite both}
+  .art .s3{animation:s3 14s linear infinite both}.art .s4{animation:s4 14s linear infinite both}
+  .art .s5{animation:s5 14s linear infinite both}.art .s6{animation:s6 14s linear infinite both}
+  .art .s7{animation:s7 14s linear infinite both}.art .s8{animation:s8 14s linear infinite both}
+  .ico .pulse{animation:led 2.4s ease-in-out infinite}
+}
+@keyframes dash{to{stroke-dashoffset:-16}}
+@keyframes led{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes s1{0%,2%{opacity:0;transform:translateY(8px)}5%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+@keyframes s2{0%,10%{opacity:0;transform:translateY(8px)}13%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+@keyframes s3{0%,18%{opacity:0;transform:translateY(8px)}21%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+@keyframes s4{0%,26%{opacity:0;transform:translateY(8px)}29%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+@keyframes s5{0%,34%{opacity:0;transform:translateY(8px)}37%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+@keyframes s6{0%,42%{opacity:0;transform:translateY(8px)}45%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+@keyframes s7{0%,50%{opacity:0;transform:translateY(8px)}53%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+@keyframes s8{0%,58%{opacity:0;transform:translateY(8px)}61%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+.art.paused *{animation-play-state:paused!important}
